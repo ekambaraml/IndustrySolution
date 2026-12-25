@@ -1,0 +1,16 @@
+site_name: Industry Solutions
+
+theme:
+  name: carbon
+  prefix: MyOrg # Text displayed before the site_name in the header
+  theme_header: g100 # Options: white, g10, g90, g100
+  theme_sidenav: g90 # Options: white, g10, g90, g100
+  header_nav_items:
+    - title: GitHub
+      url: https://github.com/ekambaraml/IndustrySolution
+      active: true
+
+markdown_extensions:
+  - toc:
+      permalink: "¤"
+
